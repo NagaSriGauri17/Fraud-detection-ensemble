@@ -1,0 +1,15 @@
+# Virtual environment
+venv/
+
+# Dataset (download separately, see README)
+bs140513_032310.csv
+
+# Trained model artifacts (regenerate by running the scripts)
+*.joblib
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
